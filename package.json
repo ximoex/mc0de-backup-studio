@@ -1,0 +1,40 @@
+{
+  "name": "mc0de-backup-studio",
+  "version": "1.0.0",
+  "description": "Plan or create one uncompressed POSIX ustar backup.",
+  "author": "mC0de",
+  "homepage": "https://mc0de.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ximoex/mc0de-backup-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ximoex/mc0de-backup-studio/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "commonjs",
+  "main": "mc0de-backup-studio.cjs",
+  "bin": {
+    "mc0de-backup-studio": "./mc0de-backup-studio.cjs"
+  },
+  "scripts": {
+    "test": "node --test test.cjs"
+  },
+  "files": [
+    "mc0de-backup-studio.cjs",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "keywords": [
+    "mc0de",
+    "cli",
+    "nodejs",
+    "developer-tools",
+    "backup-studio",
+    "backup",
+    "studio"
+  ]
+}
